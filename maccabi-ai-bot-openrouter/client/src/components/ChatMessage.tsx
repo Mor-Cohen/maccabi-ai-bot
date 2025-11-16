@@ -1,0 +1,1 @@
+export const ChatMessage=({role,content}:{role:string,content:string})=><div>{role}: {content}</div>;
